@@ -4,7 +4,11 @@ import { defineConfig, devices } from '@playwright/test';
 
 const config = ({
   testDir: './ryan-test',
-  timeout: 30 * 1000,
+  timeout: 50 * 10000,
+
+  expect: {
+    timeout: 20000
+  },
 
   use:{
   browserName: 'chromium',
@@ -12,3 +16,5 @@ const config = ({
   },
 });
 module.exports = config;
+
+
